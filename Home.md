@@ -1,1 +1,1 @@
-Welcome to the dolphin wiki!
+Nevermind!
